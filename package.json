@@ -20,8 +20,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "concurrently \"npx tailwindcss -i ./src/index.css -o ./src/output.css --watch\" \"react-scripts start\"",
-    "build": "npx tailwindcss -i ./src/index.css -o ./src/output.css && react-scripts build"
+    "start": "concurrently \"node ./node_modules/tailwindcss/lib/cli.js -i ./src/index.css -o ./src/output.css --watch\" \"react-scripts start\"",
+    "build": "node ./node_modules/tailwindcss/lib/cli.js -i ./src/index.css -o ./src/output.css && react-scripts build"
   },
   "eslintConfig": {
     "extends": [
