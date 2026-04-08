@@ -1,3 +1,6 @@
+@theme {
+  /* This tells Tailwind v4 to initialize properly */
+}
 @import "tailwindcss";
 
 body {
