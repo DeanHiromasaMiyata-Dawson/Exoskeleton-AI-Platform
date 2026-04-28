@@ -1,0 +1,5 @@
+samples: 17
+accuracy: 66.67%
+precision: 47.78%
+recall: 66.67%
+f1-score: 54.67%
